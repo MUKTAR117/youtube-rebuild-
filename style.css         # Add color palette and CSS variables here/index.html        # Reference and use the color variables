@@ -1,0 +1,53 @@
+style.css
+:root {
+    --error-color: #ff4d4d;
+    --warning-color: #ffcc00;
+    --success-color: #4caf50;
+    --bracket-color: #00bfff;
+    --keyword-color: #ff69b4;
+    --background-color: #f0f0f0;
+    --text-color: #333333;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.error {
+    color: var(--error-color);
+}
+
+.warning {
+    color: var(--warning-color);
+}
+
+.success {
+    color: var(--success-color);
+}
+
+.bracket {
+    color: var(--bracket-color);
+}
+
+.keyword {
+    color: var(--keyword-color);
+}
+
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Colorful Syntax Highlighting</title>
+</head>
+<body>
+    <h1 class="success">Success Message</h1>
+    <p class="error">This is an error message!</p>
+    <p class="warning">This is a warning message!</p>
+    <p class="bracket">[This is a bracket]</p>
+    <p class="keyword">const keyword = "Hello World";</p>
+</body>
+</html>
